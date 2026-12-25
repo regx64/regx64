@@ -30,8 +30,7 @@ pipelined tiling for matrices larger than the grid.
 - **[Thrubase](https://github.com/regx64/Thrubase)** — Helps people understand codebases, including AI-written ones. Local web UI + VS Code extension, Python first.
 - **[neural](https://github.com/regx64/neural)** — Neural network simulator in the browser, with shareable links. TypeScript.
 - **[Cotton](https://github.com/regx64)** — A programming language and its Rust implementation. Spec v0.2, lexer working.
-- **[chespedia](https://github.com/regx64/chespedia)** — Chess knowledge base. MDX content served by Next.js with a Rust backend.
-- **[OpenChess](https://github.com/regx64/OpenChess)** — Find your chess opening. MDX opening guides and courses, with Stockfish.js.
+- **[OpenChess](https://github.com/regx64/OpenChess)** — Find your chess opening. All 3,177 named openings with a trainer and Stockfish.js, plus a Korean chess encyclopedia (rules, terms, world champions) carried over from chespedia.
 - **[liner-notes](https://github.com/regx64/liner-notes)** — A community for lyric excerpts and their readings. Next.js + Supabase, full-text search over lyrics.
 - **[acc](https://github.com/regx64/acc)** — Korean public online judge with BOJ-style judging and solved.ac-style levels. Rust (axum) + SvelteKit, go-judge sandbox.
 - **[KSCA](https://github.com/regx64/KSCA)** — Korean Students Computer-Science Association. A national archive for student papers with persistent identifiers and versioning.
